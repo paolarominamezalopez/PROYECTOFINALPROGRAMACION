@@ -5,12 +5,12 @@
 
 ---
 
-### Integrantes y Matrículas
+### Integrantes 
 
-| Nombre Completo | Matrícula |
-| :--- | :---: |
-| **Paola Romina Meza López** | `198070-8` |
-| **Fernanda Monterubio Negrete** | `198183-9` |
+| Nombre Completo |
+| :--- |
+| **Paola Romina Meza López** |
+| **Fernanda Monterubio Negrete** |
 
 **Repositorio:** `https://github.com/paolarominamezalopez/PROYECTOFINALPROGRAMACION.git`
 
