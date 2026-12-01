@@ -1,3 +1,24 @@
+import tkinter as tk
+from tkinter import filedialog
+
+
+def seleccionar_archivo(titulo="Selecciona un archivo", tipos_archivo=None):
+    """Abre el explorador de archivos y devuelve la ruta del archivo seleccionado.
+    Si el usuario cancela la ventana, devuelve None.
+    """
+    if tipos_archivo is None:
+        tipos_archivo = [("Archivos de texto", "*.txt")]
+
+    root = tk.Tk()
+    root.withdraw()
+    root.attributes("-topmost", True)
+
+    ruta = filedialog.askopenfilename(title=titulo, filetypes=tipos_archivo)
+
+    root.destroy()
+    return ruta if ruta else None
+
+
 def limpiar_frase(frase: str) -> str:
     """Funcion que quita signos de puntuacion, pasa a minusculas y deja un espacio entre palabras."""
     signos = ".,;:!?¿¡"
