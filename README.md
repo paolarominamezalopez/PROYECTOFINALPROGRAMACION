@@ -37,3 +37,12 @@ Este proyecto corresponde al trabajo final de la asignatura de programación en 
 * **¿Para qué sirve?** Permite automatizar tareas de análisis y procesamiento, facilitar la inspección de resultados y demostrar una arquitectura de código limpia donde cada responsabilidad está separada en distintos scripts o funciones.
 
 ---
+## Estructura y Descripción de Cada Código
+
+```text
+PROYECTOFINALPROGRAMACION/
+├── main.py                # Punto de entrada, validación del archivo .txt y llamadas a módulos
+├── procesamiento_nlp.py   # Selección de archivo con Tkinter y limpieza de texto
+├── conteo_base.py         # Operaciones numéricas y de listas (promedio, primos, dígitos, etc.)
+├── cambio_texto.py        # Operaciones con diccionarios (invertir, filtrar y sumar valores)
+└── README.md              # Documentación del proyecto
