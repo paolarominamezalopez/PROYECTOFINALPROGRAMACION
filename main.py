@@ -2,7 +2,7 @@ from procesamiento_nlp import seleccionar_archivo, limpiar_frase, contar_vocales
 from conteo_base import promedio_sin_extremos, es_primo, suma_digitos, interseccion, eliminar_duplicados, segundo_mayor, aplanar
 from cambio_texto import invertir, filtrar_por_valor, sumar_valores
 
-while True: #le pedimos a la ia que nos ayudara a checar si funcionaba nuestro codigo ya con los cambios 
+while True:#le pedimos a la ia que nos ayudara a checar si concordaban nuestros codigos con los cambios
     ruta = seleccionar_archivo(titulo="Elegir documento", tipos_archivo=[("Archivos de texto", "*.txt")])
     if ruta is None or not ruta.endswith(".txt"):
         print("Archivo no permitido: elige un archivo .txt valido.")
