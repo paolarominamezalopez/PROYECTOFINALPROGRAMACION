@@ -17,7 +17,11 @@
 ---
 
 ## Tabla de Contenidos
-
+1. [Sobre el Proyecto](#sobre-el-proyecto) — Contexto académico del proyecto final de programación en IBERO León.
+2. [¿Qué Hace y Para Qué Sirve?](#qué-hace-y-para-qué-sirve) — Flujo de procesamiento de archivos `.txt`, funciones modulares y utilidad práctica.
+3. [Estructura y Descripción de Cada Código](#estructura-y-descripción-de-cada-código) — Detalle de `main.py`, `procesamiento_nlp.py`, `conteo_base.py` y `cambio_texto.py`.
+4. [Requisitos e Instalación](#requisitos-e-instalación) — Clonación del repositorio y librerías necesarias.
+5. [Cómo Ejecutar el Proyecto](#cómo-ejecutar-el-proyecto) — Instrucciones paso a paso para correr el programa.
 
 ---
 
